@@ -188,7 +188,7 @@ func F(chatID int64, key string, values ...locales.Arg) string {
 }
 
 func FWithLang(lang, key string, values ...locales.Arg) string {
-	var val arg
+	var val locales.Arg
 	if len(values) > 0 {
 		val = values[0]
 	}
